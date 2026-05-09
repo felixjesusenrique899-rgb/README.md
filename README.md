@@ -7,7 +7,7 @@ Se diseñó  y creó una base de datos relacional llamada *sistema_acceso*, enfo
 La base de datos está compuesta por las siguientes tablas principales:  
 + **rol:** almacena los tipos de roles del sistema (Administrador, Recepcionista, Seguridad).
 + **usuario:** guarda información de acceso de los usuarios internos.
-+ **empleado:** registra empleados relacionados con usuarios internos.*
++ **empleado:** registra empleados relacionados con usuarios internos.
 + **bitacora:** almacena eventos importantes como inicio de sesión, registros y autorizaciones.
 + **persona externa:** registra visitantes, clientes y proveedores.
 + **visitante:** extensión de persona externa para clientes.
